@@ -17,15 +17,16 @@
 > **Your sound. Everywhere.** AUVORA is a production-oriented music ecosystem foundation for web, mobile, and future connected playback surfaces.
 
 <p align="center">
-  <img src="assets/auvora-product-showcase.png" alt="AUVORA desktop and mobile product presentation" width="100%" />
+  <a href="https://auvora.me/"><img src="assets/auvora-product-showcase.png" alt="AUVORA desktop and mobile product presentation" width="100%" /></a>
 </p>
 
 ### Overview
 
 | | |
 |---|---|
+| **Website** | [auvora.me](https://auvora.me/) |
 | **Experience** | Responsive web client, mobile shell, local demo catalog, local preview playback, and persistent controls. |
-| **Public demo** | Not linked publicly in the supplied project materials. |
+| **Live experience** | [Open AUVORA](https://auvora.me/) |
 | **Current status** | Product foundation in progress. Provider accounts and hosted integrations are not presented as live. |
 
 ### Highlights
