@@ -18,7 +18,7 @@ Use Light, Dark, or System appearance, switch to AMOLED black, or pick a backgro
 
 - Create playlists and save favorites to your library.
 - Follow synchronized lyrics and use romanized lyrics when available.
-- Open Auvora Jam from the device panel to invite friends to a shared listening session.
+- Start an Auvora Jam from a track menu to invite friends to a shared listening session.
 - Play local files on Windows and Android. Offline catalog downloads depend on recording availability.
 
 <details>
