@@ -5,8 +5,8 @@
 <p align="center">Find your next track, follow the lyrics and share the queue with friends.</p>
 <p align="center">
   <a href="https://app.auvora.me/"><strong>Open web player</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/md-tech-hacker/auvora/releases/download/v1.0.5/Auvora-1.0.5.apk"><strong>Android 1.0.5</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/md-tech-hacker/auvora/releases/tag/windows-v0.1.5"><strong>Windows 0.1.5</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/md-tech-hacker/auvora/releases/download/v1.0.6/Auvora-1.0.6.apk"><strong>Android 1.0.6</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/md-tech-hacker/auvora/releases/download/v1.0.6/Auvora_1.0.6_x64-setup.exe"><strong>Windows 1.0.6</strong></a> &nbsp; · &nbsp;
   <a href="https://github.com/md-tech-hacker/auvora/releases/latest">Release notes</a>
 </p>
 
@@ -33,7 +33,7 @@ Switch between light, dark and system themes, use a black background on AMOLED s
 
 ## Take your library with you
 
-Save songs to playlists, follow time-synced lyrics and switch to romanized lyrics when available. On Android and Windows, you can also play local files. Catalog downloads depend on the recording.
+Save songs to playlists, follow time-synced lyrics and switch to romanized lyrics when available. On Android and Windows, you can also play local files. For songs available offline, open **Downloads** and choose **See All**. **Clear Finished** clears the list of finished transfers and keeps your saved music.
 
 <p align="center">
   <img src="screenshots/jam-desktop.png" width="69%" alt="Managing a shared listening session on desktop in light mode" /> &nbsp;
