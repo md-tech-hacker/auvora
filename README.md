@@ -1,51 +1,49 @@
 <p align="center">
-  <img src="banner/auvora.png" alt="Auvora" width="100%" />
+  <img src="assets/auvora-icon.png" width="76" alt="" />
+</p>
+<h1 align="center">Auvora</h1>
+<p align="center">Find your next track, follow the lyrics and share the queue with friends.</p>
+<p align="center">
+  <a href="https://app.auvora.me/"><strong>Open web player</strong></a> &nbsp; · &nbsp;
+  <a href="https://auvora.me/download/"><strong>Get Android &amp; Windows</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/md-tech-hacker/auvora/releases/latest">Release notes</a>
 </p>
 
-# Auvora
+<img src="screenshots/auvora-desktop.png" alt="Auvora Home in dark mode with Quick Picks, album artwork and the waveform player" width="100%" />
 
-Discover music, follow synchronized lyrics, and keep your library across web, Windows, and Android.
+## Share a listening session
 
-[Open the player](https://app.auvora.me/) · [Download](https://auvora.me/download/) · [Latest release](https://github.com/md-tech-hacker/auvora/releases/latest) · [Service status](https://auvora.me/status/)
-
-## Make it yours
-
-Use Light, Dark, or System appearance, switch to AMOLED black, or pick a background and adjust the player’s layout. The desktop player has five layouts and a time-remaining display. Appearance preferences stay on the device where you set them.
-
-![Auvora personalization with Light, Dark, and System themes](screenshots/desktop-personalization.png)
-
-## Listen and organize
-
-- Create playlists and save favorites to your library.
-- Follow synchronized lyrics and use romanized lyrics when available.
-- Play local files on Windows and Android. Offline catalog downloads depend on recording availability.
-
-<details>
-<summary>See the five desktop player layouts</summary>
-
-![Auvora Settings showing Classic, Centered, Compact, Minimal, and Floating Island](screenshots/desktop-player-layouts.png)
-
-</details>
-
-## Listen together with Jam
-
-Start a Jam from a track menu or the device picker. Share an invite link or QR code, then choose whether guests can add songs and control playback. Guests can preview the session before signing in.
-
-![Auvora Jam in light mode showing playback, guest permissions, listeners, and the shared queue](screenshots/jam-room.png)
-
-<details>
-<summary>See the mobile invite screen</summary>
-
-<img src="screenshots/jam-invite.png" alt="Mobile Jam invite sheet with a sample QR code, a copy button, and a Manage Jam button" width="360" />
-
-</details>
-
-## Support and updates
-
-Use **Settings → Help & support** to report an issue or send feedback. On Windows and Android, **Settings → About Auvora → App updates** shows your installed version and checks for published releases.
+Open **Connect** from the mini-player. Pick your phone speaker or connected headphones, adjust the volume, or start a **Jam**. Send friends the link or let them scan the QR code. As host, you choose who can add tracks and control playback.
 
 <p align="center">
-  <img src="screenshots/android-support.png" alt="Android Help and support panel with example feedback confirmation" width="320" />
+  <img src="screenshots/connect.png" width="31%" alt="Connected headphones, media volume and phone speaker in Connect" /> &nbsp;
+  <img src="screenshots/jam-invite.png" width="31%" alt="Sample Jam invitation and QR code" /> &nbsp;
+  <img src="screenshots/jam-room.png" width="31%" alt="Jam room showing the current song, artwork, listener permissions and queue" />
 </p>
 
-This repository is the public Auvora showcase. The application source is private. Maintained by [md-tech-hacker](https://github.com/md-tech-hacker).
+## Choose your player
+
+Switch between light, dark and system themes, use a black background on AMOLED screens, or change the backdrop. On desktop, pick a layout from **Classic**, **Centered**, **Compact**, **Minimal** or **Floating Island**. Each device keeps its own appearance.
+
+<p align="center">
+  <img src="screenshots/desktop-personalization.png" width="49%" alt="Theme and background preferences" />
+  <img src="screenshots/desktop-player-layouts.png" width="49%" alt="Desktop player layout previews" />
+</p>
+
+## Take your library with you
+
+Save songs to playlists, follow time-synced lyrics and switch to romanized lyrics when available. On Android and Windows, you can also play local files. Catalog downloads depend on the recording.
+
+<p align="center">
+  <img src="screenshots/jam-desktop.png" width="69%" alt="Managing a shared listening session on desktop in light mode" /> &nbsp;
+  <img src="screenshots/android-support.png" width="20%" alt="Help and support on Android" />
+</p>
+
+## Help and updates
+
+- **Report a problem** or send feedback from **Settings → Help &amp; support**. Keep the reference number for follow-up.
+- **Check for updates** in **Settings → About Auvora → App updates** on Android or Windows.
+
+[Support](https://auvora.me/support/) · [Service status](https://auvora.me/status/) · [All versions](https://github.com/md-tech-hacker/auvora/releases)
+
+Public showcase by [md-tech-hacker](https://github.com/md-tech-hacker). The application source is private.
