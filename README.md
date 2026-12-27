@@ -6,7 +6,7 @@
 
 Discover music, follow synchronized lyrics, and keep your library across web, Windows, and Android.
 
-[Open the player](https://app.auvora.me/) · [Download](https://auvora.me/download/) · [Release notes](https://github.com/md-tech-hacker/auvora/releases) · [Service status](https://auvora.me/status/)
+[Open the player](https://app.auvora.me/) · [Download](https://auvora.me/download/) · [Latest release](https://github.com/md-tech-hacker/auvora/releases/latest) · [Service status](https://auvora.me/status/)
 
 ## Make it yours
 
@@ -18,13 +18,25 @@ Use Light, Dark, or System appearance, switch to AMOLED black, or pick a backgro
 
 - Create playlists and save favorites to your library.
 - Follow synchronized lyrics and use romanized lyrics when available.
-- Start an Auvora Jam from a track menu to invite friends to a shared listening session.
 - Play local files on Windows and Android. Offline catalog downloads depend on recording availability.
 
 <details>
 <summary>See the five desktop player layouts</summary>
 
 ![Auvora Settings showing Classic, Centered, Compact, Minimal, and Floating Island](screenshots/desktop-player-layouts.png)
+
+</details>
+
+## Listen together with Jam
+
+Start a Jam from a track menu or the device picker. Share an invite link or QR code, then choose whether guests can add songs and control playback. Guests can preview the session before signing in.
+
+![Auvora Jam in light mode showing playback, guest permissions, listeners, and the shared queue](screenshots/jam-room.png)
+
+<details>
+<summary>See the mobile invite screen</summary>
+
+<img src="screenshots/jam-invite.png" alt="Mobile Jam invite sheet with a sample QR code, a copy button, and a Manage Jam button" width="360" />
 
 </details>
 
