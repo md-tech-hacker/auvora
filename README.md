@@ -5,7 +5,8 @@
 <p align="center">Find your next track, follow the lyrics and share the queue with friends.</p>
 <p align="center">
   <a href="https://app.auvora.me/"><strong>Open web player</strong></a> &nbsp; · &nbsp;
-  <a href="https://auvora.me/download/"><strong>Get Android &amp; Windows</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/md-tech-hacker/auvora/releases/download/v1.0.5/Auvora-1.0.5.apk"><strong>Android 1.0.5</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/md-tech-hacker/auvora/releases/tag/windows-v0.1.5"><strong>Windows 0.1.5</strong></a> &nbsp; · &nbsp;
   <a href="https://github.com/md-tech-hacker/auvora/releases/latest">Release notes</a>
 </p>
 
